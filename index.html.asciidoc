@@ -1,0 +1,52 @@
+POLÍTICA DE PRIVACIDADE
+
+Última atualização: 6 de setembro de 2026.
+
+O aplicativo Meus Medicamentos, desenvolvido por Nathalie Barros, tem como compromisso a transparência, a segurança e a proteção da privacidade de seus usuários. Esta Política de Privacidade descreve como as informações são tratadas e armazenadas ao utilizar nosso aplicativo mobile.
+
+1. Coleta e Armazenamento de Dados
+O Meus Medicamentos opera sob o princípio de privacidade por padrão (Privacy by Design) e armazenamento local exclusivo:
+
+Dados Pessoais e de Saúde: Informações cadastradas no perfil do paciente (como nome social, data de nascimento, tipo sanguíneo, contato de emergência, alergias e condições de saúde) e dados de medicamentos (nome do remédio, dosagem, estoque e horários) são armazenados exclusivamente na memória interna do seu dispositivo móvel, através das tecnologias Room Database e SharedPreferences.
+
+Sem Servidores Externos: O aplicativo não coleta, não transmite, não compartilha e não armazena dados pessoais ou de saúde em servidores externos ou na nuvem. Todos os registros permanecem restritos ao aparelho do usuário.
+
+Uso Sem Acesso à Internet: O aplicativo opera de forma autônoma e não exige conexão contínua com a internet para funcionar ou registrar suas doses.
+
+2. Permissões do Dispositivo
+Para que as funcionalidades de alerta e controle de medicamentos operem corretamente, o aplicativo solicita as seguintes permissões do sistema operacional Android:
+
+Notificações (POST_NOTIFICATIONS): Utilizada exclusivamente para exibir alertas visuais e sonoros na barra de status e na tela do aparelho no horário programado para cada dose.
+
+Alarmes Exatos (SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM): Necessária para agendar e disparar o alarme exatamente no horário correto definido pelo usuário, mesmo quando o aplicativo estiver fechado ou com a tela apagada.
+
+Vibração (VIBRATE): Utilizada para acionar o alerta vibratório do dispositivo junto ao aviso sonoro do medicamento.
+
+Iniciar no Boot (RECEIVE_BOOT_COMPLETED): Utilizada para reagendar automaticamente os lembretes de medicamentos salvos quando o dispositivo for reiniciado.
+
+3. Compartilhamento de Dados com Terceiros
+Não Venda e Não Compartilhamento: Não vendemos, alugamos, comercializamos nem compartilhamos quaisquer dados pessoais, hábitos de medicação ou informações de saúde com terceiros, empresas de publicidade, indústrias farmacêuticas ou órgãos governamentais.
+
+Sem Ferramentas de Rastreamento (SDKs de Análise): O aplicativo não utiliza ferramentas de rastreamento de terceiros (como analytics, cookies ou SDKs publicitários).
+
+4. Segurança dos Dados
+Como todos os dados estão armazenados localmente no seu aparelho, a segurança das informações depende também das medidas de proteção configuradas por você em seu dispositivo (como senhas, biometria e padrão de bloqueio de tela).
+
+5. Exclusão de Dados e Direitos do Usuário (LGPD)
+Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018):
+
+Acesso e Alteração: Você pode visualizar, editar ou atualizar todas as suas informações pessoais e de medicamentos a qualquer momento, diretamente nas telas de Perfil e Cadastro do aplicativo.
+
+Exclusão Definitiva: Para apagar permanentemente todos os seus dados do aplicativo, basta desinstalar o Meus Medicamentos do seu celular ou utilizar a opção "Limpar Dados / Limpar Armazenamento" nas configurações de aplicativos do seu sistema Android.
+
+6. Alterações nesta Política de Privacidade
+Podemos atualizar nossa Política de Privacidade periodicamente para refletir eventuais melhorias no aplicativo. Recomendamos que consulte esta página regularmente para estar ciente de quaisquer modificações.
+
+7. Contato
+Se você tiver dúvidas, sugestões ou precisar de esclarecimentos sobre esta Política de Privacidade ou sobre o uso do aplicativo, entre em contato com a desenvolvedora:
+
+Responsável: Nathalie Barros
+
+Aplicativo: Meus Medicamentos
+
+Localidade: Pinheiral - RJ, Brasil
